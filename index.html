@@ -41,7 +41,10 @@
     @media(max-width:640px) {
       .container { width:calc(100% - 32px); }
       .top { padding:24px 0; }
-      .identity { align-items:flex-start; gap:16px; }
+      .identity { display:grid; grid-template-columns:68px minmax(0,1fr); gap:16px; align-items:center; }
+      .identity > div { display:contents; }
+      .identity .eyebrow { margin:0; }
+      .identity h1, .identity .lede { grid-column:1 / -1; }
       .identity img { width:68px; height:68px; }
       h1 { font-size:26px; }
       .download { grid-template-columns:1fr; gap:16px; }
