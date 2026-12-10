@@ -32,3 +32,10 @@ DEB Package remains `rally-connect-input-csv-maker-lite`. V1.2 package version i
 portable `app/`, installed DEB `/opt/rally-connect-input-csv-maker-lite/`.
 
 Sweet Suite's own catalog/reader is maintained separately.
+
+V1.2 verification: 107 tests on macOS and native Windows/Linux CI. Mac ARM64 ZIP
+extraction, plist, sidecar, code signature and runtime smoke checks passed. Windows
+x64 PE ProductVersion, sidecar and GUI smoke checks passed. Linux x64 portable ELF,
+DEB Package/Version, extracted-install sidecar and GUI smoke checks passed on Ubuntu
+22.04 CI targeting Mint 21+. All four live final files were hashed in full and matched
+the local release artifacts before the manifest was published. Prior downloads are preserved.
